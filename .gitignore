@@ -1,0 +1,10 @@
+
+
+Classes.zip
+In_The_Island.zip
+backup/*
+
+# Ignore the build folder
+proj.android
+proj.win32/Release.win32
+proj.win32/Debug.win32

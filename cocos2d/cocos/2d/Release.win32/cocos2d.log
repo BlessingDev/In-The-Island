@@ -1,0 +1,398 @@
+﻿  ConvertUTF.c
+  ConvertUTFWrapper.cpp
+  edtaa3func.cpp
+  tinyxml2.cpp
+  ioapi.cpp
+  unzip.cpp
+  xxhash.c
+  CCMesh.cpp
+  CCObjLoader.cpp
+  CCSprite3D.cpp
+  CCSprite3DDataCache.cpp
+  atitc.cpp
+  base64.cpp
+  CCAutoreleasePool.cpp
+  ccCArray.cpp
+  CCConfiguration.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\external\xxhash\xxhash.c(312,5): warning C4804: '/': 연산에 'bool' 형식을 사용하는 것은 안전하지 않습니다.
+  CCConsole.cpp
+  CCData.cpp
+  CCDataVisitor.cpp
+  CCDirector.cpp
+  CCEvent.cpp
+  CCEventAcceleration.cpp
+  CCEventCustom.cpp
+  CCEventDispatcher.cpp
+  CCEventFocus.cpp
+  CCEventKeyboard.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\3d\CCObjLoader.h(57,5): warning C5208: typedef 이름에 사용되는 명명되지 않은 클래스가 비정적 데이터 멤버, 멤버 열거형 또는 멤버 클래스 이외의 멤버를 선언할 수 없습니다.
+  (소스 파일 '../3d/CCSprite3D.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\3d\CCObjLoader.h(57,5): warning C5208: typedef 이름에 사용되는 명명되지 않은 클래스가 비정적 데이터 멤버, 멤버 열거형 또는 멤버 클래스 이외의 멤버를 선언할 수 없습니다.
+  (소스 파일 '../3d/CCObjLoader.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\3d\CCSprite3D.cpp(48,74): warning C4390: ';': 제어된 빈 문이 있습니다. 이 문이 필요합니까?
+  CCEventListener.cpp
+  CCEventListenerAcceleration.cpp
+  CCEventListenerCustom.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\3d\CCObjLoader.h(57,5): warning C5208: typedef 이름에 사용되는 명명되지 않은 클래스가 비정적 데이터 멤버, 멤버 열거형 또는 멤버 클래스 이외의 멤버를 선언할 수 없습니다.
+  (소스 파일 '../3d/CCMesh.cpp'을(를) 컴파일하는 중)
+  
+  CCEventListenerFocus.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\CCConsole.cpp(337,24): warning C4477: 'fprintf' : 서식 문자열 '%s'에 'char *' 형식의 인수가 필요하지만 variadic 인수 2의 형식이 'WCHAR *'입니다.
+      D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\CCConsole.cpp(337,24):
+      서식 문자열에서 '%ls'을(를) 사용하는 것이 좋습니다.
+      D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\CCConsole.cpp(337,24):
+      서식 문자열에서 '%lls'을(를) 사용하는 것이 좋습니다.
+      D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\CCConsole.cpp(337,24):
+      서식 문자열에서 '%Ls'을(를) 사용하는 것이 좋습니다.
+      D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\CCConsole.cpp(337,24):
+      서식 문자열에서 '%ws'을(를) 사용하는 것이 좋습니다.
+  
+  CCEventListenerKeyboard.cpp
+  CCEventListenerMouse.cpp
+  CCEventListenerTouch.cpp
+  CCEventMouse.cpp
+  CCEventTouch.cpp
+  ccFPSImages.c
+  CCIMEDispatcher.cpp
+  CCNS.cpp
+  CCProfiling.cpp
+  CCRef.cpp
+  CCScheduler.cpp
+  CCScriptSupport.cpp
+  CCTouch.cpp
+  ccTypes.cpp
+  CCUserDefault.cpp
+  CCUserDefaultAndroid.cpp
+  ccUTF8.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../base/ccUTF8.cpp'을(를) 컴파일하는 중)
+  
+  ccUtils.cpp
+  CCValue.cpp
+  etc1.cpp
+  s3tc.cpp
+  TGAlib.cpp
+  ZipUtils.cpp
+  cocos2d.cpp
+  CCArray.cpp
+  CCDeprecated.cpp
+  CCDictionary.cpp
+  CCNotificationCenter.cpp
+  CCSet.cpp
+  CCString.cpp
+  CCAffineTransform.cpp
+  CCGeometry.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.cpp(234,15): warning C4996: 'cocos2d::cc_wcslen': deprecated로 선언되었습니다.
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.cpp(277,30): warning C4996: 'cocos2d::cc_wcslen': deprecated로 선언되었습니다.
+  CCVertex.cpp
+  Mat4.cpp
+  MathUtil.cpp
+  Quaternion.cpp
+  TransformUtils.cpp
+  Vec2.cpp
+  Vec3.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../deprecated/CCDeprecated.cpp'을(를) 컴파일하는 중)
+  
+  Vec4.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../deprecated/CCDeprecated.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../deprecated/CCDeprecated.cpp'을(를) 컴파일하는 중)
+  
+  CCPhysicsBody.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsBody.cpp'을(를) 컴파일하는 중)
+  
+  CCPhysicsContact.cpp
+  CCPhysicsJoint.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../deprecated/CCDeprecated.cpp'을(를) 컴파일하는 중)
+  
+  CCPhysicsShape.cpp
+  CCPhysicsWorld.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsShape.cpp'을(를) 컴파일하는 중)
+  
+  CCPhysicsBodyInfo_chipmunk.cpp
+  CCPhysicsContactInfo_chipmunk.cpp
+  CCPhysicsJointInfo_chipmunk.cpp
+  CCPhysicsShapeInfo_chipmunk.cpp
+  CCPhysicsWorldInfo_chipmunk.cpp
+  CCFileUtils.cpp
+  CCGLViewProtocol.cpp
+  CCImage.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsBody.cpp'을(를) 컴파일하는 중)
+  
+  CCSAXParser.cpp
+  CCThread.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../platform/CCSAXParser.cpp'을(를) 컴파일하는 중)
+  
+  CCGLView.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsContact.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsContact.cpp'을(를) 컴파일하는 중)
+  
+  CCApplication.cpp
+  CCCommon.cpp
+  CCDevice.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsWorld.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsWorld.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsShape.cpp'을(를) 컴파일하는 중)
+  
+  CCFileUtilsWin32.cpp
+  CCStdC.cpp
+  CCBatchCommand.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsJoint.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../physics/CCPhysicsJoint.cpp'을(를) 컴파일하는 중)
+  
+  CCCustomCommand.cpp
+  CCGLProgram.cpp
+  CCGLProgramCache.cpp
+  CCGLProgramState.cpp
+  CCGLProgramStateCache.cpp
+  ccGLStateCache.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 '../platform/CCFileUtils.cpp'을(를) 컴파일하는 중)
+  
+  CCGroupCommand.cpp
+  CCMeshCommand.cpp
+  CCQuadCommand.cpp
+  CCRenderCommand.cpp
+  CCRenderer.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\win32\CCDevice.cpp(393,48): warning C4838: 'const float'에서 'LONG'(으)로의 변환에는 축소 변환이 필요합니다.
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\win32\CCDevice.cpp(393,82): warning C4838: 'const float'에서 'LONG'(으)로의 변환에는 축소 변환이 필요합니다.
+  ccShaders.cpp
+  CCTexture2D.cpp
+  CCTextureAtlas.cpp
+  CCTextureCache.cpp
+  CCAction.cpp
+  CCActionCamera.cpp
+  CCActionCatmullRom.cpp
+  CCActionEase.cpp
+  CCActionGrid.cpp
+  CCActionGrid3D.cpp
+  CCActionInstant.cpp
+  CCActionInterval.cpp
+  CCActionManager.cpp
+  CCActionPageTurn3D.cpp
+  CCActionProgressTimer.cpp
+  CCActionTiledGrid.cpp
+  CCActionTween.cpp
+  CCAnimation.cpp
+  CCAnimationCache.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionInterval.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionInterval.cpp'을(를) 컴파일하는 중)
+  
+  CCAtlasNode.cpp
+  CCClippingNode.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionInstant.cpp'을(를) 컴파일하는 중)
+  
+  CCComponent.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionInstant.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionProgressTimer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCActionProgressTimer.cpp'을(를) 컴파일하는 중)
+  
+  CCComponentContainer.cpp
+  CCDrawingPrimitives.cpp
+  CCDrawNode.cpp
+  CCFont.cpp
+  CCFontAtlas.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\2d\CCFont.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  CCFontAtlasCache.cpp
+  CCFontCharMap.cpp
+  CCFontFNT.cpp
+  CCFontFreeType.cpp
+  CCGLBufferedNode.cpp
+  CCGrabber.cpp
+  CCGrid.cpp
+  CCLabel.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCFontAtlas.cpp'을(를) 컴파일하는 중)
+  
+  CCLabelAtlas.cpp
+  CCLabelBMFont.cpp
+  CCLabelTextFormatter.cpp
+  CCLabelTTF.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCFontFNT.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCFont.cpp'을(를) 컴파일하는 중)
+  
+  CCLayer.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCFontFreeType.cpp'을(를) 컴파일하는 중)
+  
+  CCMenu.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabelTextFormatter.cpp'을(를) 컴파일하는 중)
+  
+  CCMenuItem.cpp
+  CCMotionStreak.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCFontCharMap.cpp'을(를) 컴파일하는 중)
+  
+  CCNode.cpp
+  CCNodeGrid.cpp
+  CCParallaxNode.cpp
+  CCParticleBatchNode.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabel.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabel.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabel.cpp'을(를) 컴파일하는 중)
+  
+  CCParticleExamples.cpp
+  CCParticleSystem.cpp
+  CCParticleSystemQuad.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabelBMFont.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLabelBMFont.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLayer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCLayer.cpp'을(를) 컴파일하는 중)
+  
+  CCProgressTimer.cpp
+  CCRenderTexture.cpp
+  CCScene.cpp
+  CCSprite.cpp
+  CCSpriteBatchNode.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCMenuItem.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCMenuItem.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCNode.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCNode.cpp'을(를) 컴파일하는 중)
+  
+  CCSpriteFrame.cpp
+  CCSpriteFrameCache.cpp
+  CCTextFieldTTF.cpp
+  CCTileMapAtlas.cpp
+  CCTMXLayer.cpp
+  CCTMXObjectGroup.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCProgressTimer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCProgressTimer.cpp'을(를) 컴파일하는 중)
+  
+  CCTMXTiledMap.cpp
+  CCTMXXMLParser.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\2d\CCTMXXMLParser.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCScene.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCScene.cpp'을(를) 컴파일하는 중)
+  
+  CCTransition.cpp
+  CCTransitionPageTurn.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCRenderTexture.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCRenderTexture.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSpriteBatchNode.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSpriteBatchNode.cpp'을(를) 컴파일하는 중)
+  
+  CCTransitionProgress.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSprite.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSprite.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSpriteFrameCache.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCSpriteFrameCache.cpp'을(를) 컴파일하는 중)
+  
+  CCTweenFunction.cpp
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXLayer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXLayer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXLayer.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXXMLParser.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXTiledMap.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXTiledMap.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTMXTiledMap.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTransition.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTransition.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsBody.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTransitionProgress.cpp'을(를) 컴파일하는 중)
+  
+D:\Programming\C++\Cocos 2d x projects\In_The_Island\cocos2d\cocos\physics\CCPhysicsShape.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'CCTransitionProgress.cpp'을(를) 컴파일하는 중)
+  
+  1개 파일이 복사되었습니다.
+  1개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  1개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  2개 파일이 복사되었습니다.
+  cocos2d.vcxproj -> D:\Programming\C++\Cocos 2d x projects\In_The_Island\proj.win32\Release.win32\libcocos2d.lib

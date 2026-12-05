@@ -1,0 +1,535 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="win32">
+      <UniqueIdentifier>{84a8ebd7-7cf0-47f6-b75e-d441df67da40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes">
+      <UniqueIdentifier>{bb6c862e-70e9-49d9-81b7-3829a6f50471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resource">
+      <UniqueIdentifier>{715254bc-d70b-4ec5-bf29-467dd3ace079}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\main">
+      <UniqueIdentifier>{1d42ae70-1569-4a7d-8534-1d5c75ef3e30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\lib">
+      <UniqueIdentifier>{755ae8c6-9b29-4582-bc59-af07ec9c887e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\lib\GH">
+      <UniqueIdentifier>{1edfedc5-0011-4c31-9b53-17a814519532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\lib\Fan">
+      <UniqueIdentifier>{34887a9d-20f7-4e25-b4da-acc74e1776b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\scene">
+      <UniqueIdentifier>{d13e6438-97c1-4cf3-b3cf-655e0d34520c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\include">
+      <UniqueIdentifier>{b8e860a7-cbd7-46a8-b4f1-56adbedc671d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\lib\Fan\Action">
+      <UniqueIdentifier>{efd347ef-4852-4c3a-9ecb-99b590f20b7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\system">
+      <UniqueIdentifier>{40a3d2a0-2517-4d73-926f-310ace64fa9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object">
+      <UniqueIdentifier>{c24853ad-cc50-4903-8b87-c7fc951185e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding">
+      <UniqueIdentifier>{55e81054-7c69-40fa-a14d-597e5d3e2a06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding\npc">
+      <UniqueIdentifier>{273f3fc0-0a40-4f08-9f46-3ec8ea816502}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding\npc\animal">
+      <UniqueIdentifier>{b8233280-d95f-429d-b779-09685382e3ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding\npc\animal\attack">
+      <UniqueIdentifier>{cef6aa03-fba1-46b1-ad55-023b27db2495}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding\npc\animal\nonattack">
+      <UniqueIdentifier>{0e0822ac-60fa-4e9d-b281-d4dde8c94d5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\pathfinding\player">
+      <UniqueIdentifier>{e9c066b6-9c82-4e4e-a81a-3f720cb76db0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\item">
+      <UniqueIdentifier>{c3c0368a-7ee6-421d-a0d0-9daab9301e9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\plant">
+      <UniqueIdentifier>{c8389600-3b8a-4d44-a25c-d86a1e86d9ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\object\tile">
+      <UniqueIdentifier>{0e6cb9ac-3541-46bb-b8b9-02094036487a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\ui">
+      <UniqueIdentifier>{6c6d8075-8c7d-41fb-8dca-4bae4bf23612}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classes\dat">
+      <UniqueIdentifier>{cf682e22-d955-4638-9ef9-bc3dd74b092c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>win32</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\AppDelegate.cpp">
+      <Filter>Classes\main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\cGHAnimation.cpp">
+      <Filter>Classes\lib\GH</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CGHSprite.cpp">
+      <Filter>Classes\lib\GH</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\Circle.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CLinearFunction.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CMath.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CPathFindingMachine.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CRect.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CTime.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CTransform.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\FiniteStateMachine.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\Shadow.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CustomLayer.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\TestScene.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\Action.cpp">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\ShakeAction.cpp">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\OpacityAction.cpp">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\FiniteTimeAction.cpp">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\MoveAction.cpp">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\ActionDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\AfterTreatmentDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\AnimalSpawner.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\DiamondMapDrawer.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\GameSoundDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\InterActionDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\ItemDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\PlantCollector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\RectTileDrawer.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\SFileDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\SGameDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\SInputDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\SMapDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\STileDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\SUIDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CNpc.cpp">
+      <Filter>Classes\object\pathfinding\npc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\Animal.cpp">
+      <Filter>Classes\object\pathfinding\npc\animal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\AttackAnimal.cpp">
+      <Filter>Classes\object\pathfinding\npc\animal\attack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\NonAttackAnimal.cpp">
+      <Filter>Classes\object\pathfinding\npc\animal\nonattack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CPlayer.cpp">
+      <Filter>Classes\object\pathfinding\player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CCraftedItem.cpp">
+      <Filter>Classes\object\item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CEnvironmentItem.cpp">
+      <Filter>Classes\object\item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CItem.cpp">
+      <Filter>Classes\object\item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\IconItem.cpp">
+      <Filter>Classes\object\item</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CCraftInfo.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CInventory.cpp">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CPathFindingObject.cpp">
+      <Filter>Classes\object\pathfinding</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUnit.cpp">
+      <Filter>Classes\object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CGameObject.cpp">
+      <Filter>Classes\object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CFreeObject.cpp">
+      <Filter>Classes\object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CFactory.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CraftingDirector.cpp">
+      <Filter>Classes\system</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\Cinfo.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CStart.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\PrologueScene.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\LogoScene.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\HelloWorldScene.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\UILayer.cpp">
+      <Filter>Classes\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CPlant.cpp">
+      <Filter>Classes\object\plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CDiamondTile.cpp">
+      <Filter>Classes\object\tile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CRectTile.cpp">
+      <Filter>Classes\object\tile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CTile.cpp">
+      <Filter>Classes\object\tile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUI.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIBar.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIButton.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIFirepotPopup.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIIntCounting.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIInvectoryPopup.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIPausePopup.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUIPopup.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\CUISlot.cpp">
+      <Filter>Classes\ui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="main.h">
+      <Filter>win32</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\AppDelegate.h">
+      <Filter>Classes\main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\cGHAnimation.h">
+      <Filter>Classes\lib\GH</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CGHSprite.h">
+      <Filter>Classes\lib\GH</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\Circle.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CLinearFunction.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CMath.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CPathFindingMachine.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CRect.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CTime.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CTransform.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\FiniteStateMachine.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\IState.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\Shadow.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CustomLayer.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\stdafx.h">
+      <Filter>Classes\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\UserDefine.h">
+      <Filter>Classes\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\UserInclude.h">
+      <Filter>Classes\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\TestScene.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\Action.h">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\ShakeAction.h">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\OpacityAction.h">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\FiniteTimeAction.h">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\MoveAction.h">
+      <Filter>Classes\lib\Fan\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\ActionDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\AfterTreatmentDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\AnimalSpawner.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\DiamondMapDrawer.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\GameSoundDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\InterActionDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\ItemDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\PlantCollector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\RectTileDrawer.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\SFileDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\SGameDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\SInputDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\SMapDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\STileDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\SUIDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CNpc.h">
+      <Filter>Classes\object\pathfinding\npc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\Animal.h">
+      <Filter>Classes\object\pathfinding\npc\animal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\AttackAnimal.h">
+      <Filter>Classes\object\pathfinding\npc\animal\attack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\NonAttackAnimal.h">
+      <Filter>Classes\object\pathfinding\npc\animal\nonattack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CPlayer.h">
+      <Filter>Classes\object\pathfinding\player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CCraftedItem.h">
+      <Filter>Classes\object\item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CEnvironmentItem.h">
+      <Filter>Classes\object\item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CItem.h">
+      <Filter>Classes\object\item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\IconItem.h">
+      <Filter>Classes\object\item</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CInventory.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CCraftInfo.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CPathFindingObject.h">
+      <Filter>Classes\object\pathfinding</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUnit.h">
+      <Filter>Classes\object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CGameObject.h">
+      <Filter>Classes\object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CFreeObject.h">
+      <Filter>Classes\object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CFactory.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CraftingDirector.h">
+      <Filter>Classes\system</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\Cinfo.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CStart.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\PrologueScene.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\LogoScene.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\HelloWorldScene.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CPlant.h">
+      <Filter>Classes\object\plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CDiamondTile.h">
+      <Filter>Classes\object\tile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CRectTile.h">
+      <Filter>Classes\object\tile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CTile.h">
+      <Filter>Classes\object\tile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUI.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIBar.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIButton.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIFirepotPopup.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIIntCounting.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIInventoryPopup.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIPausePopup.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUIPopup.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\CUISlot.h">
+      <Filter>Classes\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\UserEnum.h">
+      <Filter>Classes\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\UILayer.h">
+      <Filter>Classes\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\ErrorLogger.h">
+      <Filter>Classes\lib\Fan</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="game.rc">
+      <Filter>resource</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Resources\data\Craft.dat">
+      <Filter>Classes\dat</Filter>
+    </None>
+    <None Include="..\Resources\data\map.dat">
+      <Filter>Classes\dat</Filter>
+    </None>
+  </ItemGroup>
+</Project>
