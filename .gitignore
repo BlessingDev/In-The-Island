@@ -8,3 +8,7 @@ backup/*
 proj.android
 proj.win32/Release.win32
 proj.win32/Debug.win32
+proj.win32/.vs/
+proj.wp8-xaml
+proj.ios_mac
+cocos2d/plugin/plugins

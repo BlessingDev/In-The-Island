@@ -1,0 +1,474 @@
+01-27 19:32:47.374: D/dalvikvm(21181): Trying to load lib /data/app-lib/com.mrtak.intheisland-2/libcocos2dcpp.so 0x416123d8
+01-27 19:32:47.449: D/dalvikvm(21181): Added shared lib /data/app-lib/com.mrtak.intheisland-2/libcocos2dcpp.so 0x416123d8
+01-27 19:32:47.449: D/JniHelper(21181): JniHelper::setJavaVM(0x40d50660), pthread_self() = 1074371804
+01-27 19:32:47.529: D/Cocos2dxActivity(21181): model=SHV-E500S
+01-27 19:32:47.529: D/Cocos2dxActivity(21181): product=deloslteskt
+01-27 19:32:47.529: D/Cocos2dxActivity(21181): isEmulator=false
+01-27 19:32:47.634: D/libEGL(21181): loaded /system/lib/egl/libEGL_mali.so
+01-27 19:32:47.639: D/libEGL(21181): loaded /system/lib/egl/libGLESv1_CM_mali.so
+01-27 19:32:47.649: D/libEGL(21181): loaded /system/lib/egl/libGLESv2_mali.so
+01-27 19:32:47.654: E/(21181): Device driver API match
+01-27 19:32:47.654: E/(21181): Device driver API version: 20
+01-27 19:32:47.654: E/(21181): User space API version: 20 
+01-27 19:32:47.654: E/(21181): mali: REVISION=Linux-r3p2-01rel2 BUILD_DATE=Mon Nov 18 21:41:36 KST 2013 
+01-27 19:32:47.654: D/WritingBuddyImpl(21181): getCurrentWritingBuddyView() 
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): {
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_vertex_array_object: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_BGRA8888: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_ATITC: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_S3TC: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	cocos2d.x.version: cocos2d-x 3.1.1
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_discard_framebuffer: true
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	cocos2d.x.compiled_with_profiler: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_PVRTC: false
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	cocos2d.x.build_type: DEBUG
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.renderer: Mali-400 MP
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_ETC1: true
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	cocos2d.x.compiled_with_gl_state_cache: true
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.version: OpenGL ES 2.0
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.supports_NPOT: true
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.max_texture_units: 8
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.vendor: ARM
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): 	gl.max_texture_size: 4096
+01-27 19:32:47.669: D/cocos2d-x debug info(21181): }
+01-27 19:32:47.779: D/cocos2d-x debug info(21181): create _backToForegroundlistener for GLProgramState
+01-27 19:32:47.784: D/main(21181): cocos_android_app_init
+01-27 19:32:47.794: D/CCFileUtilsAndroid.cpp(21181): relative path = data/Craft.dat
+01-27 19:32:47.794: D/CCFileUtilsAndroid.cpp(21181): relative path = data/map.dat
+01-27 19:32:47.804: D/CCFileUtilsAndroid.cpp(21181): relative path = tile/grass.png
+01-27 19:32:47.924: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/player/normal/stand/player_normal_stand.plist
+01-27 19:32:47.924: D/cocos2d-x debug info(21181): cocos2d: SpriteFrameCache: Trying to use file objects/player/normal/stand/player_normal_stand.png as texture
+01-27 19:32:47.924: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/player/normal/stand/player_normal_stand.png
+01-27 19:32:47.959: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/small_tree/small tree.png
+01-27 19:32:47.969: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/raspberry/berry.png
+01-27 19:32:47.999: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:47.999: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:47.999: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:47.999: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:47.999: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.019: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.019: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.019: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.019: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.019: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.044: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.044: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.044: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.044: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.044: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.049: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/fig/berry.png
+01-27 19:32:48.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.069: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.069: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.089: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/bamboo/Tree rm 02.png
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.104: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.104: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.104: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.169: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.169: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.189: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.189: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.189: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.189: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.189: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.219: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.219: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.219: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.219: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.219: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.224: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.224: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.224: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.224: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.224: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.234: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.239: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.239: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.239: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.239: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.254: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.254: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.254: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.254: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.254: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.284: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.284: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.284: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.284: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.284: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.299: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.299: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.299: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.299: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.299: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.309: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.309: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.309: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.309: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.309: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.329: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.329: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.329: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.329: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.329: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.349: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.349: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.349: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.349: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.349: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.389: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.389: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.389: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.389: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.389: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.419: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.419: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.419: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.419: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.419: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.424: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.424: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.424: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.424: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.424: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.434: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.434: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.434: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.434: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.434: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.454: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.454: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.454: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.454: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.454: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.464: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.464: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.464: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.494: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.494: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.494: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.494: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.494: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.499: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.499: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.499: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.499: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.499: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.504: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.504: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.504: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.504: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.504: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.549: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.549: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.549: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.549: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.549: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.574: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.574: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.574: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.574: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.574: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.589: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.589: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.589: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.589: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.589: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.604: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.604: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.604: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.604: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.604: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.634: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.634: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.634: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.634: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.634: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.644: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.644: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.644: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.644: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.644: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.689: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.689: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.689: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.689: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.689: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.699: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.699: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.699: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.704: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.704: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.704: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.704: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.704: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.709: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.709: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.709: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.709: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.709: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.724: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.724: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.724: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.734: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.734: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.734: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.734: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.734: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.749: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.749: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.749: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.749: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.749: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.764: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.764: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.764: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.764: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.764: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.779: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.779: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.779: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.779: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.779: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.784: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.784: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.784: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.784: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.784: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.789: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.789: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.789: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.789: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.789: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.804: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.804: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.804: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.804: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.804: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.819: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.819: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.819: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.819: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.819: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.824: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.824: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.824: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.824: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.824: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.834: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.834: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.834: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.834: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.834: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.839: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.839: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.839: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.839: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.839: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.844: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.849: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.849: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.849: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.849: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.859: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.859: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.859: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.869: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.869: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.869: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.874: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.874: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.874: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.874: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.874: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.879: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.879: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.879: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.879: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.879: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.884: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.884: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.884: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.884: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.884: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.889: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.889: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.889: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.889: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.889: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.904: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.904: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.904: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.904: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.904: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.924: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.924: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.924: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.924: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.924: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.949: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.949: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.949: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.954: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.954: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.964: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.969: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.969: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.969: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.969: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:48.979: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.979: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.979: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:48.979: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:48.979: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.019: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.024: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.024: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.024: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.024: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.039: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.044: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.044: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.044: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.044: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.049: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.049: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.049: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.049: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.049: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.069: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.069: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.069: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.099: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.099: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.099: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.109: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.109: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.109: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.109: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.109: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.119: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.119: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.119: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.119: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.119: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.129: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.129: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.129: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.129: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.129: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.134: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.134: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.134: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.134: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.134: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.144: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.144: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.144: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.144: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.144: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.164: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.164: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.164: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.164: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.164: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.169: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.169: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.169: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.184: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.184: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.184: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.184: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.184: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.229: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.229: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.229: D/cocos2d-x debug info(21181): cocos2d: fullPathForFilename: No file found at objects/plant/big_tree/apple tree 01.png. Possible missing file.
+01-27 19:32:49.229: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/plant/big_tree/apple tree 01.png
+01-27 19:32:49.229: D/CCFileUtilsAndroid.cpp(21181): asset is nullptr
+01-27 19:32:49.239: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/hp, hungry bar.png
+01-27 19:32:49.249: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/hpbar/bar.png
+01-27 19:32:49.254: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/hungrybar/bg.png
+01-27 19:32:49.254: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/hungrybar/bar.png
+01-27 19:32:49.259: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/time/day_bg.png
+01-27 19:32:49.264: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/time/day_bar.png
+01-27 19:32:49.269: D/CCFileUtilsAndroid.cpp(21181): relative path = ui/ingame/inventory/normal.png
+01-27 19:32:49.329: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/animal/bear/left_stand/bear_left_stand.plist
+01-27 19:32:49.329: D/cocos2d-x debug info(21181): cocos2d: SpriteFrameCache: Trying to use file objects/animal/bear/left_stand/bear_left_stand.png as texture
+01-27 19:32:49.334: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/animal/bear/left_stand/bear_left_stand.png
+01-27 19:32:49.509: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/animal/pig/day_left_stand/pig_day_left_stand.plist
+01-27 19:32:49.514: D/cocos2d-x debug info(21181): cocos2d: SpriteFrameCache: Trying to use file objects/animal/pig/day_left_stand/pig_day_left_stand.png as texture
+01-27 19:32:49.514: D/CCFileUtilsAndroid.cpp(21181): relative path = objects/animal/pig/day_left_stand/pig_day_left_stand.png
+01-27 19:32:49.694: A/libc(21181): Fatal signal 11 (SIGSEGV) at 0x0000001c (code=1), thread 21197 (Thread-6418)
